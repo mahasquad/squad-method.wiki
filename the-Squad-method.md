@@ -1,0 +1,1 @@
+I decide to publish this method to protect it from plagia. It is better to have original than a poor copy. This methodology is a personal relatization, it comes from an agile composition of existing methodology (OpenUp, Iconix, Use-Case 2.0,...). I created this working method more than fifteen years ago. For lack of time, I never published it.
